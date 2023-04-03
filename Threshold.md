@@ -18,7 +18,7 @@ You will...
 
 ## Determine the threshold
 
-1. Complete Steps 1-12 of [running the detector](https://github.com/alrice12/Bm-Bcall-Detector/wiki#run-the-detector)
+1. Complete Steps 1-12 of [running the detector](https://github.com/MarineBioAcousticsRC/Bm-Bcall-Detector/wiki#run-the-detector)
    - For Step 3 the input directory should contain **one** xwav file instead of a whole directory and the threshold value should be set to 25
    - If you get the error 
 
