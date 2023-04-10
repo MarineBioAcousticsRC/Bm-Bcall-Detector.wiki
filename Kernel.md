@@ -13,7 +13,7 @@ In SOCAL, kernels are typically made for the following months every year:
 
 The same kernel can be used for all sites within in a region.
 
-💡 **Tip:** the calls chosen must be at least 24 hours apart to ensure that the call template you create truly represents an "average" call. If the calls that were averaged occur close together in time, there is a good chance they could be from the same whale. That would mean you've created a good call template that specific whale, but a bad template for the whole population. 
+💡 **Tip:** The calls chosen must be at least 24 hours apart to ensure that the call template you create truly represents an "average" call. If the calls that were averaged occur close together in time, there is a good chance they could be from the same whale. That would mean you've created a good call template for that specific whale, but a bad template for the whole population. 
 
 ## Requirements
 - MATLAB 2013b
@@ -63,6 +63,8 @@ The same kernel can be used for all sites within in a region.
       ![logcall](https://user-images.githubusercontent.com/54909460/178126652-a97daafe-e0dd-469a-9b49-02da1e3b1cf5.png)
 
 14. Skip 24 h ahead in the data and continue to scan for B calls, repeating steps 6-13 until you've measured at least 30 calls 
+
+💡 **Tip:** If you've gone through the full month and have not selected 30 calls, you can start looking for calls before or after the month you already looked through. For example, if you were making a June kernel, continue looking for calls in July until you've reached 30 calls; if you were making an October kernel, start at the end of September and scan backwards through the data until you've reached 30 calls. 
 
 15. Once you’ve finished picking calls, open loadKernelPicks.m
 
